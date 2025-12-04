@@ -1,0 +1,2 @@
+# shrijii-gum-base
+responsive 
